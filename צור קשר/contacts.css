@@ -1,0 +1,144 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.head_cakes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 20vh;
+  background-color: rgb(238, 24, 142);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2%;
+  z-index: 1000;
+}
+
+.logo{
+  height: 100%;
+  width: 20vw;
+  object-fit: contain;
+}
+
+.home {
+  height: 15vh;
+  width: auto;
+  border-radius: 50%;
+}
+
+.try {
+  text-align: center;
+  color: white;
+}
+
+.subtitle {
+  font-size: 1vw;
+  font-style: italic;
+}
+
+.contact-form-container {
+  margin-top: 25vh;
+  padding: 3%;
+  text-align: center;
+  background-color: #fff0f5;
+  color: #361d2a;
+}
+
+.contact-form-container h2 {
+  font-size: 2.5em;
+  color: rgb(238, 24, 142);
+  margin-bottom: 2%;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 2px solid #ff69b4;
+  border-radius: 10px;
+  font-size: 1em;
+  font-family: sans-serif;
+}
+
+.contact-form textarea {
+  height: 120px;
+  /* resize: vertical; */
+}
+
+.contact-form button {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 20px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: white;
+  color: #ff69b4;
+  border: 2px solid #ff69b4;
+}
+@media (max-width: 768px) {
+  .head_cakes {
+    height: 23vh;
+  }
+  .contact-form-container{
+    margin-top: 25vh;
+  }
+  .logo {
+    width: 25vw;
+    height: auto;
+  }
+
+  .try h1{
+    font-size: 3.5vw;
+  }
+  
+  .subtitle {
+    font-size: 1.5vw;
+    font-style: italic;
+  }
+}
+
+@media (max-width: 480px) {
+  .head_cakes {
+    flex-direction: column;
+    height: 40vh;
+    padding: 5%;
+  }
+  .contact-form-container{
+    margin-top: 42vh;
+  }
+  .logo, .home {
+    width: 40vw;
+    height: auto;
+    margin-bottom: 10px;
+  }
+  
+  .try h1 {
+    font-size: 1.5em;
+  }
+
+  .subtitle {
+    font-size: 2.5vw;
+  }
+}

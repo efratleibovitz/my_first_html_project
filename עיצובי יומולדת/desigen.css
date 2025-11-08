@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    background-color: rgba(246, 74, 169, 0.603);
+
+}
+.header{
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 20vh;
+    background-color: rgb(238, 24, 142);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo, .home{
+    width: 20vw;
+    height: 100%;
+    object-fit: contain;
+
+}
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 0.5%;
+}
+
+.home img {
+    max-height: 90%;
+    max-width: 90%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+.try{
+    text-align: center;
+    color: white;
+}
+
+.try h1{
+    font-size: 4vw;
+    margin-bottom: 5px;
+    font-family:'Comic Sans MS', cursive, sans-serif ;
+}
+.subtitle{
+    font-size: 2vw;
+    font-style: italic;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+.main{
+    margin-top: 20vh;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    align-items: start;
+    gap: 1%;
+    padding: 2%;
+    
+
+}
+
+.offers{
+    background-color:#ff69b4;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    transition:  0.5s ease;
+
+}
+.offers:hover {
+    transform: scale(1.05);
+    position: relative;
+    z-index: 1;
+}
+
+.offers img{
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.offers h3{
+    font-size: 1.2em;
+    color: white;
+    margin: 10px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+
+}
+@media (max-width: 900px) {
+    .main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px){
+    .main{
+        grid-template-columns: 1fr;
+    }
+    .logo, .home{
+        width: 25vw;
+    }
+    .try h1{
+        font-size: 4vw;
+    }
+    .subtitle{
+        font-size: 2.5vw;
+    }
+    .offers{
+        height: 30vh;
+    }
+}

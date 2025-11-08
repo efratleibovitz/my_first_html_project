@@ -1,0 +1,239 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+
+.header {
+    background: linear-gradient(135deg, rgb(238, 24, 142), rgb(255, 119, 193));
+    color: rgb(69, 196, 255);
+    height: 30vh;
+    padding: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-bottom: 4px solid #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.headlogo {
+    text-align: center;
+}
+
+.logo {
+    height:10vh;
+   
+}
+
+.hh2 {
+    font-family: 'Comic Sans MS', Verdana, Impact, sans-serif;
+    font-size: 2rem;
+    color: #00d5ff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+    letter-spacing: 1px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    /*margin-top: 0.5rem;*/
+}
+
+.buttons button {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+    color: rgb(238, 24, 142);
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background-color: #ffccf1;
+    transform: scale(1.05);
+}
+
+
+
+  .morebottons {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: absolute;
+    top:1%;
+    left: 1%;
+    gap: 0.7rem;
+    margin-top: 0.5rem;
+    
+    
+}
+
+
+.zor {
+    background-color: white;
+    color: rgb(238, 24, 142);
+    font-size: 1.7rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    cursor: pointer;
+    flex-shrink: 0;
+    width: 2.8rem;
+    height: 2.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
+ 
+    
+}
+
+.zor:hover {
+    background-color: #ffe0f0;
+    transform: scale(1.1);
+}
+
+  .body{
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    direction: ltr;
+    background-color: #fff0f5; /* רקע בהיר ונעים */
+    height: 30%; /* גובה אחיד לכל התמונות */
+    /*margin-top: 3%;*/
+    padding: 3%;
+    
+  }
+  
+  .pictures {
+    display: flex;
+    width: fit-content;
+    animation: scroll 25s linear infinite;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .pictures img {
+    width: 20vw;             
+    height: 20vw;           
+    object-fit: cover; 
+    margin-right: 10px;
+  /*  border-radius: 1em;*/
+    transition: transform 0.3s ease;
+  }
+  
+  .pictures img:hover {
+    transform: scale(1.05); /* אפקט קופץ */
+    z-index: 10;
+  }
+  
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+  .body .pictures:hover{
+    animation-play-state: paused;
+  }
+  .pictures div{
+    position: relative;
+    display: inline-block;
+    text-align: center;
+
+  }
+  .pictures h2{
+   position: absolute;
+    bottom: 2%;
+    color: aliceblue;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    font-size: 75%;
+  }
+ 
+.t{
+  align-items: center;
+  text-align: center;
+  color: rgb(238,24,142) ;
+}
+.text{
+  align-items: center;
+  text-align: center;
+}
+ .down{
+    height: 25vh;
+    background-color: rgb(252, 238, 248);
+    box-shadow: -3px 1px 10px ;
+    width: 100%;
+    padding: 2%;
+  }
+  .tables{
+    width: 100%;
+    direction: rtl;
+    /*border-collapse: collapse; */
+  }
+  .tables ul{
+      list-style: none;
+  
+  }
+  .tables li:hover{
+    color:rgb(238,24,142) ;
+  }
+  .tables th{
+    color:rgb(94, 212, 248);
+  }
+  .tables td{
+    padding: 0.5% 6% 0 0;
+  }
+  @media screen and (min-width:768px) {
+    .logo{
+      height: 10vh;
+    }
+    .zor{
+      height: 3rem;
+      width: 3rem;
+      font-size: 2rem;
+    }
+    .pictures h2{
+      font-size: 1.2rem ;
+    }
+  }
+   @media screen and (min-width:992px) {
+      .logo{
+       height:10vh ; 
+       margin-bottom: 0.5rem;
+      }
+      .buttons{
+        margin-top: 0.5rem;
+      }
+      .buttons button {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.9rem;
+      }
+      .zor{
+        height: 4rem;
+        width: 4rem;
+        font-size: 2.5rem;
+      }
+      .pictures h2{
+        font-size: 200% ;
+      }
+     
+    }
+  
+
